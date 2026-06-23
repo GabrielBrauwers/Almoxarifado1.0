@@ -1,9 +1,9 @@
-#Almoxarifado 1.0
+# Almoxarifado 1.0
 
 Sistema desktop de controle de almoxarifado escolar desenvolvido em Java com interface gráfica Swing, integração com banco de dados MySQL e autenticação via LDAP/Active Directory.
 
 
-#Funcionalidades
+# Funcionalidades
 
 
 Controle de estoque — cadastro, listagem, adição e alteração de itens com controle de quantidade disponível, emprestada, indisponível e inativa
@@ -16,7 +16,7 @@ Visão geral — tela resumida do estado atual do estoque
 
 
 
-#Tecnologias
+# Tecnologias
 
 CamadaTecnologiaLinguagemJava SEInterface gráficaSwing (NetBeans GUI Builder)Banco de dadosMySQL / MariaDBDriver JDBCMariaDB Java Client 2.7.2AutenticaçãoLDAP (javax.naming)IDEApache NetBeansBuildApache Ant
 
@@ -35,7 +35,7 @@ Almoxarifado1.0/
 └── build.xml          # Build Ant (NetBeans)
 
 
-#Pré-requisitos
+# Pré-requisitos
 
 
 Java JDK 8 ou superior
@@ -45,7 +45,7 @@ Servidor LDAP/Active Directory (opcional — necessário apenas para importar al
 
 
 
-#Como executar
+# Como executar
 
 
 Clone o repositório:
@@ -61,12 +61,12 @@ Execute o projeto com F6 ou pelo menu Run > Run Project
 
 
 
-#Configuração do banco de dados
+# Configuração do banco de dados
 
 As configurações de conexão (servidor, porta, banco, usuário e senha) são salvas no arquivo lib/almox.cfg e podem ser alteradas diretamente pela tela de Configurações da aplicação.
 
 
-#Observações
+# Observações
 
 
 O sistema foi desenvolvido como projeto acadêmico para o curso de Bacharelado em Computação
